@@ -1,0 +1,79 @@
+.j { 
+    text-align: center;
+    font-size: x-large;
+    margin-bottom: 50px;
+}
+table {
+  border-collapse: collapse;
+  border-spacing: 8px;
+  font-size: 25px;
+  margin: auto;
+}
+
+td div{
+  font-size: small;
+}
+
+
+      td {
+            width: 70px;
+            height: 70px;
+            vertical-align: middle;
+             background-color: rgb(255, 255, 255);
+            
+      }
+      .border {
+        border: 1px solid #000000;
+      }
+      #H{
+        background-color:rgb(160, 132, 189) ;
+      }
+      #Laranja{
+        background-color: rgb(245, 200, 117);
+      }
+      #A{
+        background-color: rgb(255, 255, 117);
+      }
+      #meio{
+        background-color: rgb(189, 252, 63);
+      }
+      #verde{
+        background-color: rgb(86, 191, 86);
+      }
+      #amarelo{
+        background-color: rgb(255, 255, 0);
+      }
+      #rebeca{
+        background-color: rgb(143, 41, 244);
+      }
+      #rosa{ 
+        background-color: rgb(255, 129, 150);
+      }
+      #nobre
+      {
+        background-color: aqua;
+      }
+      #cinza{
+        background-color: gray;
+      }
+      #azul{
+        background-color: rgb(138, 255, 255);
+      }
+      #fundo{
+        background-color: rgb(128, 112, 145);
+      }
+
+
+      .tabela2{
+        max-width: 75%;
+      }
+      .bo{
+        display: flex;
+        gap: 10px;
+      }
+    .boo{
+      height: 20px;
+      width: 20px;
+    }
+
+    
